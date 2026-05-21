@@ -60,6 +60,6 @@ This repository centers on practical perception problems in warehouse automation
 
 If you are working on pallet localization, autonomous forklifts, warehouse robotics, industrial object detection, or related intelligent logistics systems, I welcome collaboration and technical exchange.
 
-**Contact:** [zhuguozhou9@gmail.com](mailto:zhuguozhou9@gmail.com)
+**Contact:** [3451214843@qq.com](mailto:3451214843@qq.com)
 
 No payment is required. No citation is required. The purpose is to help advance the field together.
